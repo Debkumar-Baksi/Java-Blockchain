@@ -26,8 +26,11 @@ This project demonstrates core blockchain concepts including block creation, cry
 noobchain/
 ├── NoobChain.java      # Main class with blockchain logic
 ├── Block.java          # Block class definition
-└── StringUtil.java     # Cryptographic utility methods
+├── StringUtil.java     # Cryptographic utility methods
+└── Wallet.java         # Wallet key generation class
 ```
+
+Read [docs/GUIDE.md](docs/GUIDE.md) for detailed information on how the code works.
 
 ## How It Works
 
@@ -121,7 +124,7 @@ Adjust difficulty based on your testing needs and computational resources.
 This is a **proof-of-concept implementation** and is not production-ready. Missing features include:
 - Network/peer-to-peer functionality
 - Transaction handling
-- Wallet system
+- Wallet system (Wallet skeleton present, but not integrated into the chain)
 - Consensus mechanisms beyond proof-of-work
 - Merkle trees
 - Security hardening
